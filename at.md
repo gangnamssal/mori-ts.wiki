@@ -14,7 +14,7 @@ console.log(lastElement); // 출력: 3
 ```
 
 ### 예시 2: 비동기 반복자에서 요소 가져오기
-```
+```tsx
 import { at, toAsync } from 'mori-ts';
 
 const asyncIterable = (async function* () {
