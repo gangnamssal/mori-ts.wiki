@@ -18,7 +18,7 @@ console.log(result); // 출력: 3
 ### 예시 2: 세 인수를 더하는 함수
 
 ```tsx
-import curry from './curry';
+import { curry } from 'mori-ts';
 
 // 세 인수를 더하는 함수
 const add = curry((a: number, b: number, c: number) => a + b + c);
