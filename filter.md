@@ -47,4 +47,21 @@ result.next().then(console.log); // 출력: { done: false, value: { name: 'item 
 result.next().then(console.log); // 출력: { done: true, value: undefined }
 ```
 
-### 
+### 파이프라인과 함께 사용하기
+```tsx
+import { pipe, toAsync, toArray, filter } from 'mori-ts';
+
+const iter = [1, 2, 3];
+
+const res = pipe(
+  iter,
+  toAsync,
+  filter(item => item === 1),
+  toArray,
+);
+
+res.then(console.log); // 출력: [1]
+```
+
+### 테스트 코드 링크
+https://github.com/gangnamssal/mori-ts/blob/main/src/core/filter/filter.spec.ts
