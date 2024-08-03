@@ -56,3 +56,6 @@ const res = pipe(
 
 console.log(res); // 출력: [2, 4, 6, 8, 10, 12]
 ```
+
+### 테스트 코드 링크
+https://github.com/gangnamssal/mori-ts/blob/main/src/core/concat/concat.spec.ts
