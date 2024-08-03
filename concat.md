@@ -26,7 +26,7 @@ console.log(iterator.next().done);  // 출력: true
 
 ### 예시 2: 다양한 타입의 iterable을 연결하기
 ```tsx
-import { concat } from './path-to-your-library';
+import { concat } from 'mori-ts';
 
 const array1 = [1, 2, 3];
 const array2 = [{ a: 1 }, { a: 2 }, { a: 3 }];
