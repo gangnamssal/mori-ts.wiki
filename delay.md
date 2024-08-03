@@ -41,3 +41,6 @@ import { map, pipe, toArray, toAsync, delay } from 'mori-ts';
   console.log(`Elapsed time: ${end - start}ms`); // time: 약 3000ms
 })();
 ```
+
+### 테스트 코드 링크
+https://github.com/gangnamssal/mori-ts/blob/main/src/core/delay/delay.spec.ts
