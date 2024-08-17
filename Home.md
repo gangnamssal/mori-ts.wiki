@@ -124,6 +124,14 @@
 - 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/reduce
 
+### reverse
+
+- iterable 객체의 요소를 역순으로 반환합니다.
+- 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
+- 문자열, Map, Set 등 다양한 iterable 객체를 지원합니다.
+- pipe 함수와 함께 사용하여 다양한 조합의 함수 체인을 만들 수 있습니다.
+- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/reverse
+
 ### some
 
 - 주어진 조건을 만족하는 요소가 iterable 객체에 존재하는지를 검사합니다.
