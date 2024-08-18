@@ -37,6 +37,9 @@ import { pipe, range, length } from 'mori-ts';
 
 const res = pipe(range(1, 10), length);
 console.log(res); // 출력: 9
+
+const res2 = pipe(range(1, 5), toAsync, length);
+res2.then(console.log); // 출력: 4
 ```
 
 ### 테스트 코드 링크
