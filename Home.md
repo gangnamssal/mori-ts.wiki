@@ -11,6 +11,14 @@
 - 동기 및 비동기 iterable 모두를 지원합니다.
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/chunk
 
+### compact
+
+- 주어진 동기 및 비동기 iterable에서 falsy 값을 제거하여 반환합니다.
+
+- 동기 및 비동기 iterable 모두를 지원합니다.
+
+- 예시(Example): https://github.com/gangnamssal/mori-ts/wiki/compact
+
 ### concat
 
 - 주어진 동기 iterable들을 연결하여 하나의 iterable로 반환합니다.
