@@ -27,7 +27,7 @@ const result = await toArray(compact(asyncIterable));
 console.log(result); // 출력: [1, 2, 3]
 ```
 
-### 예시 4: 파이프라인과 함께 사용
+### 예시 3: 파이프라인과 함께 사용
 ```tsx
 import { pipe, range, map, compact, toArray } from 'mori-ts';
 
