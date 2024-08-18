@@ -99,6 +99,12 @@
 - 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/join
 
+### length
+
+- length 함수는 iterable의 요소 개수를 반환합니다.
+- 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
+- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/length
+
 ### map
 
 - 주어진 함수를 iterable의 각 요소에 적용하여 새로운 이터러블을 생성합니다.
