@@ -13,18 +13,7 @@ const result = filter(item => item.value === 1, items);
 console.log([...result]); // 출력: [{ name: 'item 1', value: 1 }]
 ```
 
-### 예시 2: 비동기 배열에서 사용
-```tsx
-import { toAsync, filter } from 'mori-ts';
-
-const items = Promise.resolve([1, 2, 3]);
-
-const result = filter(item => item === 1, await items);
-
-console.log([...result]); // 출력: [1]
-```
-
-### 예시 3: 파이프라인과 함께 사용하기
+### 예시 2: 파이프라인과 함께 사용하기
 ```tsx
 import { pipe, toAsync, toArray, filter } from 'mori-ts';
 
