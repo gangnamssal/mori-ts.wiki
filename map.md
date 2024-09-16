@@ -20,7 +20,7 @@ console.log([...result]); // 출력: [2, 4, 6]
 
 ### 예시 3: 파이프라인과 함께 사용
 ```tsx
-import { pipe, toAsync, map } from 'mori-ts';
+import { pipe, toAsync, map, toArray } from 'mori-ts';
 
 const res = pipe(
   [1, 2, 3],
