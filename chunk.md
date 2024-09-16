@@ -12,18 +12,7 @@ console.log([...result]); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
 console.log(toArray(result)); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
 ```
 
-### 예시 2: 비동기 반복자를 일정 크기로 나누기
-```tsx
-import { chunk, pipe, toAsync, toArray } from 'mori-ts';
-
-const asyncIterable = (async function* () {
-  yield* [1, 2, 3, 4, 5, 6, 7, 8, 9];
-})();
-
-const res = await pipe(asyncIterable, toAsync, chunk(2), toArray); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
-```
-
-### 예시 3: 파이프라인과 함께 사용하기
+### 예시 2: 파이프라인과 함께 사용하기
 ```tsx
 import { chunk, pipe, map, toArray, toAsync } from 'mori-ts';
 
