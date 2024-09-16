@@ -20,7 +20,7 @@ console.log(result); // 15
 
 ### 예시 3: 파이프라인과 함께 사용하기
 ```tsx
-import { reduce } from 'mori-ts';
+import { reduce, pipe, toAsync } from 'mori-ts';
 
 const iter = [1, 2, 3];
 
