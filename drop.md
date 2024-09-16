@@ -14,7 +14,7 @@ const result = [...drop(2, 'hello')];
 console.log(result); // 출력: ['l', 'l', 'o']
 ```
 
-### 예시 4: pipe와 함께 사용
+### 예시 3: pipe와 함께 사용
 ```tsx
 import { pipe, toArray, drop, toAsync } from 'mori-ts';
 
