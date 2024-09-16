@@ -51,14 +51,12 @@ const resultMapped = pipe(
   map(x => x * 2),
   take(3),
   toArray,
-);
-console.log(resultMapped); // [0, 2, 4]
+); // 출력: [0, 2, 4]
 
 const resultReduced = pipe(
   range(0, 10),
   map(x => x * 2),
   filter(x => x % 2 === 0),
   reduce((acc, x) => acc + x),
-);
-console.log(resultReduced); // 90
+); // 출력: 90
 ```
