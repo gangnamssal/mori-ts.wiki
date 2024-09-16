@@ -26,19 +26,22 @@ console.log(iterator.next().done);  // 출력: true
 
 ### 예시 2: 다양한 타입의 iterable을 연결하기
 ```tsx
-import { concat } from 'mori-ts';
+import { concat, toArray } from 'mori-ts';
 
 const array1 = [1, 2, 3];
 const array2 = [{ a: 1 }, { a: 2 }, { a: 3 }];
 const array3 = [];
-
-// 여러 타입의 iterable을 연결하여 하나의 iterable로 반환합니다.
-const result = concat(array1, array2, array3);
-console.log([...result]); // 출력: [1, 2, 3, { a: 1 }, { a: 2 }, { a: 3 }]
-
 const array4 = ['a', 'b', 'c'];
+
+const result = concat(array1, array2, array3);
+
+console.log([...result]); // 출력: [1, 2, 3, { a: 1 }, { a: 2 }, { a: 3 }]
+console.log(toArray(result)); // 출력: [1, 2, 3, { a: 1 }, { a: 2 }, { a: 3 }]
+
 const result2 = concat(array1, array3, array4);
+
 console.log([...result2]); // 출력: [1, 2, 3, 'a', 'b', 'c']
+console.log(toArray(result2)); // 출력: [1, 2, 3, 'a', 'b', 'c']
 ```
 
 ### 예시 3: 파이프라인과 함께 사용하기
