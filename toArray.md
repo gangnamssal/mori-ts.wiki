@@ -3,8 +3,7 @@
 import { toArray } from 'mori-ts';
 
 const iter = [1, 2, 3];
-const result = toArray(iter);
-console.log(result); // [1, 2, 3]
+const result = toArray(iter); // [1, 2, 3]
 ```
 
 ### 예시 2: 비동기 iterable 처리
@@ -17,8 +16,7 @@ async function* asyncIterable() {
   yield 3;
 }
 
-const result = await toArray(asyncIterable());
-console.log(result); // [1, 2, 3]
+const result = await toArray(asyncIterable()); // [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
