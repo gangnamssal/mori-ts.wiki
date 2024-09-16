@@ -24,12 +24,16 @@ import { pipe, toAsync, map } from 'mori-ts';
 
 const res = pipe(
   [1, 2, 3],
+  map(value => value * 2),
+  toArray,
+); // 출력: [2, 4, 6]
+
+const res2 = await pipe(
+  [1, 2, 3],
   toAsync,
   map(value => value * 2),
   toArray,
-);
-
-console.log(await res); // 출력: [2, 4, 6]
+); // 출력: [2, 4, 6]
 ```
 
 ### 테스트 코드 링크
