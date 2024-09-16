@@ -4,28 +4,13 @@ import { some } from 'mori-ts';
 
 const arr = [1, 2, 3, 4, 5];
 const result = some(item => item > 3, arr);
+
 console.log(result); // true
 ```
 
-### 예시 2: 비동기 iterable 처리
+### 예시 2: 파이프라인과 함께 사용하기
 ```tsx
-import { some } from 'mori-ts';
-
-async function* asyncIterable() {
-  yield 1;
-  yield 2;
-  yield 3;
-  yield 4;
-  yield 5;
-}
-
-const result = await some(item => item > 3, asyncIterable());
-console.log(result); // true
-```
-
-### 예시 3: 파이프라인과 함께 사용하기
-```tsx
-import { pipe, map, filter, some } from 'mori-ts';
+import { pipe, map, filter, some, toAsync } from 'mori-ts';
 
 const result = pipe(
   [1, 2, 3, 4, 5],
@@ -35,6 +20,16 @@ const result = pipe(
 );
 
 console.log(result); // false
+
+const result2 = pipe(
+  [1, 2, 3, 4, 5],
+  toAsync,
+  map(item => item * 2),
+  filter(item => item > 5),
+  some(item => item > 10)
+);
+
+console.log(result2); // false
 ```
 
 ### 테스트 코드 링크
