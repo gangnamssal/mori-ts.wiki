@@ -48,16 +48,12 @@ const result = pipe(
 console.log(result); // 출력: 4
 
 // 비동기 반복자에서 요소들을 두 배로 만든 후, 2보다 큰 요소들 중 마지막 요소를 가져옵니다.
-const asyncResult = pipe(
+const asyncResult = await pipe(
   [Promise.resolve(1), Promise.resolve(2), Promise.resolve(3)],
   toAsync,
   map(x => x * 2),
   at(-1)
-);
-
-asyncResult.then(element => {
-  console.log(element); // 출력: 6
-});
+); // 출력: 6
 ```
 
 ### 테스트 코드 링크
