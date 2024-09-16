@@ -2,11 +2,8 @@
 ```tsx
 import { delay } from 'mori-ts';
 
-(async () => {
-  // 1초 대기 후 1을 반환
-  const result = await delay(1000, 1);
-  console.log(result); // 출력: 1
-})();
+const result = await delay(1000, 1);
+console.log(result); // 1초 대기 후 출력: 1
 ```
 
 ### 예시 2: 값 없이 사용
