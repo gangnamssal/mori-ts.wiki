@@ -1,6 +1,6 @@
 ### 예시 1: 여러 배열을 연결하기
 ```tsx
-import { concat } from 'mori-ts';
+import { concat, toArray } from 'mori-ts';
 
 const array1 = [1, 2, 3];
 const array2 = [4, 5, 6];
@@ -8,7 +8,9 @@ const array3 = [7, 8, 9];
 
 // 세 배열을 연결하여 하나의 iterable로 반환합니다.
 const result = concat(array1, array2, array3);
+
 console.log([...result]); // 출력: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+console.log(toArray(result)); // 출력: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 // 각 요소를 순차적으로 확인합니다.
 const iterator = concat(array1, array2, array3);
