@@ -41,6 +41,9 @@ const result = zip(iter1, iter2);
 ```tsx
 import { zip } from 'mori-ts';
 
+const iter1 = [1, 2, 3];
+const iter2 = ['a', 'b', 'c'];
+
 const res = pipe(iter2, zip(iter1), toArray);
 // 결과: [[1, 'a'], [2, 'b'], [3, 'c']]
 ```
