@@ -37,9 +37,18 @@ const asyncIter = (async function* () {
 
 ### 예시 4: pipe와 함께 사용
 ```tsx
-import { pipe, toArray, drop } from 'mori-ts';
+import { pipe, toArray, drop, toAsync } from 'mori-ts';
 
 const result = pipe(
+  [1, 2, 3, 4, 5],
+  drop(2),
+  toArray,
+);
+
+console.log(result); // 출력: [3, 4, 5]
+
+const result = await pipe(
+  toAsync,
   [1, 2, 3, 4, 5],
   drop(2),
   toArray,
