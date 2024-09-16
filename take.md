@@ -16,7 +16,7 @@ const result = pipe([1, 2, 3, 4, 5], take(3), toArray);
 console.log(result); // [1, 2, 3]
 
 const result2 = await pipe([1, 2, 3, 4, 5], toAsync, take(3), toArray);
-console.log(result); // [1, 2, 3]
+console.log(result2); // [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
