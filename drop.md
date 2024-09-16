@@ -39,15 +39,13 @@ const asyncIter = (async function* () {
 ```tsx
 import { pipe, toArray, drop } from 'mori-ts';
 
-(async () => {
-  const result = await pipe(
-    [1, 2, 3, 4, 5],
-    drop(2),
-    toArray,
-  );
+const result = await pipe(
+  [1, 2, 3, 4, 5],
+  drop(2),
+  toArray,
+);
 
-  console.log(result); // 출력: [3, 4, 5]
-})();
+console.log(result); // 출력: [3, 4, 5]
 ```
 
 ### 테스트 코드 링크
