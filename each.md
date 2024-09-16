@@ -9,23 +9,7 @@ each(x => sum += x, arr);
 console.log(sum); // 출력: 6
 ```
 
-### 예시 2: 비동기 iterable에서 사용
-```tsx
-import { each } from 'mori-ts';
-
-const asyncIter = (async function* () {
-  yield 1;
-  yield 2;
-  yield 3;
-})();
-
-(async () => {
-  await each(async (x) => console.log(x), asyncIter);
-  // 콘솔 출력: 1, 2, 3
-})();
-```
-
-### 예시 3: 파이프라인에서 사용
+### 예시 2: 파이프라인에서 사용
 ```tsx
 import { pipe, toArray, each } from 'mori-ts';
 
