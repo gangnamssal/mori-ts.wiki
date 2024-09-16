@@ -3,7 +3,9 @@
 ```tsx
 import { find } from 'mori-ts';
 
-const result = find(x => x > 2, [1, 2, 3, 4, 5]);
+const array = [1, 2, 3, 4, 5];
+
+const result = find(x => x > 2, array);
 
 console.log(result); // 출력: 3
 ```
