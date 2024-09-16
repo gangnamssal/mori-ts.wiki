@@ -39,7 +39,7 @@ const asyncIter = (async function* () {
 ```tsx
 import { pipe, toArray, drop } from 'mori-ts';
 
-const result = await pipe(
+const result = pipe(
   [1, 2, 3, 4, 5],
   drop(2),
   toArray,
