@@ -24,7 +24,7 @@ console.log([...iter]); // 출력: [1, 2, 2, 4, 3, 6]
 
 ### 예시 4: 파이프라인과 함께 사용
 ```tsx
-import { pipe, toArray, flatMap } from 'mori-ts';
+import { pipe, toArray, flatMap, toAsync } from 'mori-ts';
 
 const iter = [1, 2, 3];
 
@@ -32,8 +32,14 @@ const res = pipe(
   iter,
   flatMap(a => [[[a]], [[[[[[a * 2]]]]]]]),
   toArray,
-);
-console.log(res); // 출력: [1, 2, 2, 4, 3, 6]
+); // 출력: [1, 2, 2, 4, 3, 6]
+
+const res2 = await pipe(
+  iter,
+  toAsync,
+  flatMap(a => [[[a]], [[[[[[a * 2]]]]]]]),
+  toArray,
+); // 출력: [1, 2, 2, 4, 3, 6]
 ```
 
 ### 테스트 코드 링크
