@@ -14,27 +14,6 @@ const result = [...drop(2, 'hello')];
 console.log(result); // 출력: ['l', 'l', 'o']
 ```
 
-### 예시 3: 비동기 iterable에서 사용
-```tsx
-import { drop } from 'mori-ts';
-
-const asyncIter = (async function* () {
-  yield 1;
-  yield 2;
-  yield 3;
-  yield 4;
-  yield 5;
-})();
-
-(async () => {
-  const result = [];
-  for await (const item of drop(2, asyncIter)) {
-    result.push(item);
-  }
-  console.log(result); // 출력: [3, 4, 5]
-})();
-```
-
 ### 예시 4: pipe와 함께 사용
 ```tsx
 import { pipe, toArray, drop, toAsync } from 'mori-ts';
