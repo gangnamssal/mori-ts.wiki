@@ -8,11 +8,7 @@ const array = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 // 배열을 크기 2로 나누어 반환합니다.
 const result = chunk(2, array);
 console.log([...result]); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
-
-// toArray를 사용하여 배열로 변환합니다.
-const arrayResult = toArray(chunk(2, array));
-console.log(arrayResult); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
-
+console.log(toArray(result)); // 출력: [[1, 2], [3, 4], [5, 6], [7, 8], [9]]
 ```
 
 ### 예시 2: 비동기 반복자를 일정 크기로 나누기
