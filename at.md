@@ -44,8 +44,7 @@ const result = pipe(
   map(x => x * 2),
   filter(x => x > 2),
   at(0)
-);
-console.log(result); // 출력: 4
+); // 출력: 4
 
 // 비동기 반복자에서 요소들을 두 배로 만든 후, 2보다 큰 요소들 중 마지막 요소를 가져옵니다.
 const asyncResult = await pipe(
