@@ -20,12 +20,21 @@ result.then(console.log); // 출력: true
 
 ### 예시 3: 파이프라인에서 사용
 ```tsx
-import { pipe, map, every } from 'mori-ts';
+import { pipe, map, every, toAsync } from 'mori-ts';
 
 const arr = [1, 2, 3];
 
 const result = pipe(
   arr,
+  map(x => x * 2),
+  every(x => x > 0),
+);
+
+console.log(result); // 출력: true
+
+const result2 = await pipe(
+  arr,
+  toAsync,
   map(x => x * 2),
   every(x => x > 0),
 );
