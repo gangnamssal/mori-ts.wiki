@@ -13,26 +13,7 @@ const lastElement = at(-1, array);
 console.log(lastElement); // 출력: 3
 ```
 
-### 예시 2: 비동기 반복자에서 요소 가져오기
-```tsx
-import { at, toAsync } from 'mori-ts';
-
-const asyncIterable = (async function* () {
-  yield* [1, 2, 3];
-})();
-
-// 인덱스 1의 요소를 가져옵니다.
-at(1, asyncIterable).then(element => {
-  console.log(element); // 출력: 2
-});
-
-// 인덱스 -1의 요소를 가져옵니다 (배열의 끝에서 첫 번째 요소).
-at(-1, asyncIterable).then(element => {
-  console.log(element); // 출력: 3
-});
-```
-
-### 예시 3: 파이프라인과 함께 사용하기
+### 예시 2: 파이프라인과 함께 사용하기
 ```tsx
 import { at, pipe, map, filter, toAsync } from 'mori-ts';
 
