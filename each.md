@@ -34,7 +34,10 @@ const logMessage = (message) => {
 };
 
 const arr = [1, 2, 3];
-pipe(arr, each(logMessage), toArray); // 콘솔 출력: 1, 2, 3
+
+const res = pipe(arr, each(logMessage), toArray); // 콘솔 출력: 1, 2, 3
+
+console.log(res); // 출력: [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
