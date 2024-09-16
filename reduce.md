@@ -4,6 +4,7 @@ import { reduce } from 'mori-ts';
 
 const numbers = [1, 2, 3, 4, 5];
 const result = reduce((acc, value) => acc + value, 0, numbers);
+
 console.log(result); // 15
 ```
 
@@ -13,6 +14,7 @@ import { reduce } from 'mori-ts';
 
 const objects = [{ x: 1 }, { x: 2 }, { x: 3 }, { x: 4 }, { x: 5 }];
 const result = reduce((acc, value) => acc + value.x, 0, objects);
+
 console.log(result); // 15
 ```
 
@@ -26,9 +28,7 @@ const res = pipe(
   iter,
   toAsync,
   reduce((acc, value) => acc + value),
-);
-
-console.log(res); // 6
+); // 출력: 6
 ```
 
 ### 테스트 코드 링크
