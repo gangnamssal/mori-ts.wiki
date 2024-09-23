@@ -1,9 +1,10 @@
 ### 예시 1: 동기 iterable에서 사용
 ```tsx
-import { delayIter } from 'mori-ts';
+import { timeOut } from 'mori-ts';
 
-const iter = delayIter(100, [1, 2, 3]);
+const iter = timeOut(100, [1, 2, 3]);
 
+// 100ms 이후 출력
 console.log(await iter.next()); // 출력: { value: 1, done: false }
 console.log(await iter.next()); // 출력: { value: 2, done: false }
 console.log(await iter.next()); // 출력: { value: 3, done: false }
@@ -11,7 +12,7 @@ console.log(await iter.next()); // 출력: { value: 3, done: false }
 
 ### 예시 2: 비동기 iterable에서 사용
 ```tsx
-import { delayIter } from 'mori-ts';
+import { timeOut } from 'mori-ts';
 
 
 const asyncIter = (async function* () {
@@ -20,8 +21,9 @@ const asyncIter = (async function* () {
   yield 3;
 })();
 
-const iter = delayIter(100, asyncIter);
+const iter = timeOut(100, asyncIter);
 
+// 100ms 이후 출력
 console.log(await iter.next()); // 출력: { value: 1, done: false }
 console.log(await iter.next()); // 출력: { value: 2, done: false }
 console.log(await iter.next()); // 출력: { value: 3, done: false }
@@ -29,14 +31,14 @@ console.log(await iter.next()); // 출력: { value: 3, done: false }
 
 ### 예시 3: pipe와 함께 사용
 ```tsx
-import { map, pipe, toArray, delayIter } from 'mori-ts';
+import { map, pipe, toArray, timeOut } from 'mori-ts';
 
 const start = Date.now();
 
 const res = await pipe(
   [1, 2, 3],
   map(x => x + 1),
-  delayIter(300),
+  timeOut(300),
   toArray,
 );
 
@@ -47,4 +49,4 @@ console.log(`Elapsed time: ${end - start}ms`); // 출력: 약 300ms
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/delay-iter/delay-iter.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/core/time-out/time-out.spec.ts
