@@ -54,22 +54,6 @@
 
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/delay
 
-### delayEach
-
-- 주어진 지연 시간 동안 각 요소를 대기하면서 제공된 iterable을 반환하는 함수입니다.
-
-- 이 함수는 동기 및 비동기 iterable 모두를 지원하며, 비동기 작업에서 각 요소의 처리를 일정 시간 간격으로 지연시킬 수 있습니다.
-
-- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/delayEach
-
-### delayIter
-
-- 주어진 지연 시간(ms) 동안 각 요소의 반환을 대기하며 iterable을 생성하는 함수입니다.
-
-- 이 함수는 동기와 비동기 iterable 모두를 지원합니다. 이를 통해 각 요소가 일정한 시간 간격으로 처리되도록 제어할 수 있습니다.
-
-- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/delayIter
-
 ### drop
 
 - 처음 n개의 요소를 생략하고, 나머지 요소를 반환하는 함수입니다.
@@ -135,6 +119,14 @@
 - 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
 
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/flatMap
+
+### interval
+
+- 주어진 지연 시간 동안 각 요소를 대기하면서 제공된 iterable을 반환하는 함수입니다.
+
+- 이 함수는 동기 및 비동기 iterable 모두를 지원하며, 비동기 작업에서 각 요소의 처리를 일정 시간 간격으로 지연시킬 수 있습니다.
+
+- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/interval
 
 ### join
 
@@ -215,6 +207,14 @@
 - 동기 및 비동기 iterable 모두에서 사용될 수 있습니다.
 
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/take
+
+### timeOut
+
+- 주어진 지연 시간(ms) 동안 각 요소의 반환을 대기하며 iterable을 생성하는 함수입니다.
+
+- 이 함수는 동기와 비동기 iterable 모두를 지원합니다. 이를 통해 각 요소가 일정한 시간 간격으로 처리되도록 제어할 수 있습니다.
+
+- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/timeOut
 
 ### toArray
 
