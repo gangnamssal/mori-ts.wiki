@@ -35,4 +35,4 @@ const result2 = await pipe(
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/chunk/chunk.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/chunk.spec.ts
