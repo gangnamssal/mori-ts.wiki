@@ -44,4 +44,4 @@ console.log(result); // 출력: 6
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/find/find.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/find.spec.ts
