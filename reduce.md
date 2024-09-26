@@ -32,4 +32,4 @@ const res = pipe(
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/reduce/reduce.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/reduce.spec.ts
