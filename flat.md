@@ -35,4 +35,4 @@ const res2 = await pipe(iter2, toAsync, flat, toArray); // 출력: [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/flat/flat.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/flat.spec.ts
