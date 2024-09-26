@@ -23,4 +23,4 @@ console.log(await toIterValue(res)); // 6
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/to-iter-value/to-iter-value.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/to-iter-value.spec.ts
