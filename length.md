@@ -43,4 +43,4 @@ res2.then(console.log); // 출력: 4
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/length/length.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/length.spec.ts
