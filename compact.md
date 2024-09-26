@@ -42,4 +42,4 @@ console.log(res); // 출력: [1, 3, 5, 7, 9]
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/compact/compact.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/compact.spec.ts
