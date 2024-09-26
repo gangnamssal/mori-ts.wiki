@@ -60,3 +60,6 @@ const resultReduced = pipe(
   reduce((acc, x) => acc + x),
 ); // 출력: 90
 ```
+
+### 테스트 코드 링크
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/range.spec.ts
