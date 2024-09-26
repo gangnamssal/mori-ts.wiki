@@ -39,4 +39,4 @@ console.log(end - start);                // 실행 시간은 대략 2000ms 입�
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/concurrent/concurrent.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/concurrent.spec.ts
