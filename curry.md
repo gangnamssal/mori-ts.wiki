@@ -36,4 +36,4 @@ console.log(result); // 출력: 6
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/curry/curry.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/curry.spec.ts
