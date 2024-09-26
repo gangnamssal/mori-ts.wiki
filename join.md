@@ -31,4 +31,4 @@ console.log(res); // 출력: '1,2,3'
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/join/join.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/join.spec.ts
