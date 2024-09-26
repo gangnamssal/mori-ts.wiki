@@ -32,4 +32,4 @@ console.log(await iter.next()); // { done: true, value: undefined }
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/to-async/to-async.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/to-async.spec.ts
