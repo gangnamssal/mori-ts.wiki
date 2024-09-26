@@ -37,4 +37,4 @@ console.log(result); // 출력: [3, 4, 5]
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/drop/drop.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/drop.spec.ts
