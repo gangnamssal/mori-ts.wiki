@@ -20,4 +20,4 @@ const result = await toArray(asyncIterable()); // [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/to-array/to-array.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/to-array.spec.ts
