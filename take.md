@@ -20,4 +20,4 @@ console.log(result2); // [1, 2, 3]
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/take/take.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/take.spec.ts
