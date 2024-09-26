@@ -13,4 +13,4 @@ console.log(result); // 111
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/pipe/pipe.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/pipe.spec.ts
