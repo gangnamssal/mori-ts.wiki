@@ -46,4 +46,4 @@ console.log(`Elapsed time: ${end - start}ms`); // 출력: 약 300ms
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/interval/interval.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/interval.spec.ts
