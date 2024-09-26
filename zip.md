@@ -32,4 +32,4 @@ const res2 = pipe(iter2, toAsync, zip(iter1), toArray);
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/zip/zip.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/zip.spec.ts
