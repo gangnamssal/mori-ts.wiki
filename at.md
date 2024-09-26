@@ -37,4 +37,4 @@ const asyncResult = await pipe(
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/at/at.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/at.spec.ts
