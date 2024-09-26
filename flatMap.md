@@ -43,4 +43,4 @@ const res2 = await pipe(
 ```
 
 ### 테스트 코드 링크
-https://github.com/gangnamssal/mori-ts/blob/main/src/core/flat-map/flat-map.spec.ts
+https://github.com/gangnamssal/mori-ts/blob/main/src/test/flat-map.spec.ts
