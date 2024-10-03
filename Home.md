@@ -248,11 +248,11 @@
 
 - **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/toAsync
 
-### toIterValue
+### toValue
 
-- toIterValue 함수는 주어진 iterable 객체에서 `값`을 `추출`합니다.
+- toValue 함수는 주어진 iterable 객체에서 `값`을 `추출`합니다.
 
-- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/toIterValue
+- **예시(Example)** : https://github.com/gangnamssal/mori-ts/wiki/toValue
 
 ### zip
 
